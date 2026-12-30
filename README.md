@@ -2,7 +2,7 @@
 
 **In-engine hybrid 2D rigging editor built in Godot 4.6 (.NET 8 / C#)** as part of the [Threadbound: Expedition Zero](https://github.com/xanoju/ProjetoLimb) production pipeline.
 
-![BoneRig Studio — Parts & Guide Mannequin](docs/images/rig-01-partes-manequim.webp)
+![BoneRig Studio — Full 2D Bone Rig Overlay](docs/images/rig-01-bones-closeup.webp)
 
 ## Problem Solved
 
@@ -18,9 +18,9 @@ Rigid cutout sprites break silhouette readability during deep bends, while manua
 
 ## Gallery
 
-| Hybrid Mesh & Joint Weights | Analytic 2-Bone IK & Squash |
-| :---: | :---: |
-| ![Mesh and Bend Tab](docs/images/rig-02-malha-dobra.webp) | ![IK and Squash Tab](docs/images/rig-03-ik-squash.webp) |
+| Skeleton & Joints Tab | Hybrid Mesh & Joint Weights | Analytic 2-Bone IK & Squash |
+| :---: | :---: | :---: |
+| ![Skeleton Editor Tab](docs/images/rig-02-editor-skeleton.webp) | ![Mesh and Bend Tab](docs/images/rig-02-malha-dobra.webp) | ![IK and Squash Tab](docs/images/rig-03-ik-squash.webp) |
 
 | Real Skill Replication vs. Original Frames (`Jab, Direto`) | Continuous 2-Coin Combo Strip |
 | :---: | :---: |
